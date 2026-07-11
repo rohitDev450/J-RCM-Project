@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>J RCM Services — Empowering Healthcare. Optimizing Revenue.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cur" id="cur"></div>
+<div class="cur-ring" id="curRing"></div>
+<button id="stt" onclick="window.scrollTo({top:0,behavior:'smooth'})">&#8593;</button>
+
+<!-- ── NAV ── -->
+<nav id="nav">
+  <div class="nav-brand" id="navBrand">
+    <div class="nav-logo-box"><img src="images/logo.WEBP" alt="J RCM Services logo" style="width:90%;height:90%;object-fit:contain"></div>
+    <div class="nav-txt">
+      <span class="n1">J RCM Services</span>
+      <span class="n2">Empowering Healthcare</span>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a id="navAbout">About</a></li>
+    <li><a id="navServices">Services</a></li>
+    <li><a id="navProcess">Process</a></li>
+    <li><a id="navWhy">Why Us</a></li>
+    <li><a id="navContact">Contact</a></li>
+    <li><a id="navAppt" class="nav-cta-btn">Book Appointment</a></li>
+  </ul>
+  <button class="ham" id="ham" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mob" id="mob">
+  <a id="mHome">Home</a>
+  <a id="mAbout">About</a>
+  <a id="mServices">Services</a>
+  <a id="mProcess">Process</a>
+  <a id="mWhy">Why Us</a>
+  <div class="mob-div"></div>
+  <a id="mContact">Contact Us</a>
+  <a id="mAppt" class="accent">&#128197; Book Appointment</a>
+</div>
+
+<!-- ════════ PAGE: HOME ════════ -->
+<div id="page-home" class="page active">
+
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grad"></div>
+  <div class="hero-grid"></div>
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <h1 class="hero-h1">Smarter <em>Revenue.</em><br>Better Patient <em>Care.</em></h1>
+      <p class="hero-sub">We optimize your revenue cycle so you can focus on delivering exceptional healthcare. End-to-end RCM services — precise, transparent, and built for lasting financial performance.</p>
+      <div class="hero-btns">
+        <button class="btn btn-teal" id="heroApptBtn">Book Appointment &nbsp;&#8594;</button>
+        <button class="btn btn-outline" id="heroServBtn">Explore Services &nbsp;&#8595;</button>
+      </div>
+    </div>
+    <div class="hero-vis">
+      <div class="chip c1"><div class="chip-v">$2.4M+</div><div class="chip-l">Revenue Recovered</div></div>
+      <div class="hero-card">
+        <span class="hero-tag">Medical Coding &#10003;</span>
+        <img src="images/Hero section H1.jpg" alt="Healthcare Revenue Management" class="hero-card-img" loading="eager" referrerpolicy="no-referrer" style="background:#e8eef2">
+      </div>
+      <div class="chip c2"><div class="chip-v">500+</div><div class="chip-l">Happy Clients</div></div>
+    </div>
+    <div class="hero-vis-mob">
+      <img src="images/Hero section H1.jpg" alt="Healthcare" loading="eager" referrerpolicy="no-referrer" style="background:#e8eef2">
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <div class="ticker-item">Revenue Cycle Expertise <span class="ticker-sep">&#10022;</span></div>
+    <div class="ticker-item">Accuracy &amp; Compliance <span class="ticker-sep">&#10022;</span></div>
+    <div class="ticker-item">Financial Growth <span class="ticker-sep">&#10022;</span></div>
+    <div class="ticker-item">Partnership You Can Trust <span class="ticker-sep">&#10022;</span></div>
+    <div class="ticker-item">Denial Management <span class="ticker-sep">&#10022;</span></div>
+    <div class="ticker-item">Medical Coding Excellence <span class="ticker-sep">&#10022;</span></div>
+    <div class="ticker-item">HIPAA Compliant <span class="ticker-sep">&#10022;</span></div>
+    <div class="ticker-item">24/7 Expert Support <span class="ticker-sep">&#10022;</span></div>
+    <div class="ticker-item">Revenue Cycle Expertise <span class="ticker-sep">&#10022;</span></div>
+    <div class="ticker-item">Accuracy &amp; Compliance <span class="ticker-sep">&#10022;</span></div>
+    <div class="ticker-item">Financial Growth <span class="ticker-sep">&#10022;</span></div>
+    <div class="ticker-item">Partnership You Can Trust <span class="ticker-sep">&#10022;</span></div>
+    <div class="ticker-item">Denial Management <span class="ticker-sep">&#10022;</span></div>
+    <div class="ticker-item">Medical Coding Excellence <span class="ticker-sep">&#10022;</span></div>
+    <div class="ticker-item">HIPAA Compliant <span class="ticker-sep">&#10022;</span></div>
+    <div class="ticker-item">24/7 Expert Support <span class="ticker-sep">&#10022;</span></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="section about-bg" id="about">
+  <div class="inner">
+    <div class="two-col">
+      <div class="img-block sl">
+        <img src="images/Hero section H2-1.jpg" alt="Healthcare billing professionals" loading="lazy" referrerpolicy="no-referrer" style="background:#e8eef2">
+        <div class="img-badge"><div class="num">15+</div><div class="lbl">Years of Healthcare<br>Revenue Excellence</div></div>
+      </div>
+      <div class="sr2">
+        <div class="eyebrow">About J RCM Services</div>
+        <h2 class="h2">Rooted In Accuracy,<br><em>Built For Healthcare Excellence</em></h2>
+        <p class="lead">J RCM Services is a specialized healthcare revenue cycle management company dedicated to helping hospitals, clinics, and medical practices reduce claim denials, improve cash flow, and stay fully compliant. We combine deep industry knowledge with modern technology to ensure every claim, every code, and every payment is handled with precision.</p>
+        <p class="lead" style="margin-top:13px">Revenue Cycle Management covers the entire financial journey of a patient — from scheduling and registration through billing, collections, and reporting. An effective RCM process ensures timely cash flow and maximizes reimbursements.</p>
+        <ul class="checklist">
+          <li>Minimize claim denials with certified coding expertise</li>
+          <li>Improve collections and accelerate cash flow</li>
+          <li>Transparent reporting — always know your numbers</li>
+          <li>Technology-driven workflows for maximum efficiency</li>
+          <li>HIPAA-compliant processes with full audit trails</li>
+          <li>Dedicated account managers for personalized support</li>
+        </ul>
+        <div style="margin-top:28px"><button class="btn btn-teal" id="aboutApptBtn">Get Started Today &nbsp;&#8594;</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="inner">
+    <div class="sr" style="text-align:center;margin-bottom:44px">
+      <div class="eyebrow" style="justify-content:center">Our Services</div>
+      <h2 class="h2" style="text-align:center">Expert RCM For Your<br><em>Practice Needs</em></h2>
+      <p class="lead" style="text-align:center;margin:0 auto">We deliver healthcare-focused revenue cycle services that improve cash flow, reduce denials, and keep your operations compliant — with precision at every step.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card sr d1"><div class="svc-n">01</div><div class="svc-ico">&#127991;&#65039;</div><h3>Medical Coding</h3><p>Certified CPT, ICD-10-CM, and HCPCS coding by trained specialists ensuring accuracy and maximum reimbursement while maintaining full payer compliance.</p></div>
+      <div class="svc-card sr d2"><div class="svc-n">02</div><div class="svc-ico">&#128203;</div><h3>Charge Entry</h3><p>Precise, timely charge entry into your billing system so every service rendered is captured and ready for clean claim submission.</p></div>
+      <div class="svc-card sr d3"><div class="svc-n">03</div><div class="svc-ico">&#128179;</div><h3>Payment Posting</h3><p>Accurate ERA/EOB payment posting ensuring every dollar received is properly reconciled and reflected in your accounts.</p></div>
+      <div class="svc-card sr d4"><div class="svc-n">04</div><div class="svc-ico">&#128201;</div><h3>Account Receivable (AR) Follow-up</h3><p>Relentless AR follow-up on outstanding claims to accelerate collections and minimize aging receivables.</p></div>
+      <div class="svc-card sr d5"><div class="svc-n">05</div><div class="svc-ico">&#9889;</div><h3>Denial Management</h3><p>Root-cause analysis and expert appeals on denied claims to recover revenue that might otherwise be written off.</p></div>
+      <div class="svc-card sr d6"><div class="svc-n">06</div><div class="svc-ico">&#128269;</div><h3>Eligibility Verification</h3><p>We verify patient eligibility and benefits before services are delivered to reduce claim rejections and surprise balances.</p></div>
+      <div class="svc-card sr d7"><div class="svc-n">07</div><div class="svc-ico">&#9997;&#65039;</div><h3>Data Entry</h3><p>Reliable, high-accuracy data entry support across patient records, claims, and billing documentation.</p></div>
+      <div class="svc-card sr d8"><div class="svc-n">08</div><div class="svc-ico">&#8987;</div><h3>Typing</h3><p>Fast, accurate typing and transcription support for medical documentation and administrative records.</p></div>
+      <div class="svc-card sr d9"><div class="svc-n">09</div><div class="svc-ico">&#128222;</div><h3>Customer Service</h3><p>Responsive, professional support handling patient and provider queries with a people-first approach.</p></div>
+      <div class="svc-card sr d10"><div class="svc-n">10</div><div class="svc-ico">&#129309;</div><h3>Outsourcing</h3><p>End-to-end RCM outsourcing that lets your team focus on patient care while we manage the back-office workload.</p></div>
+      <div class="svc-card sr d11"><div class="svc-n">11</div><div class="svc-ico">&#128202;</div><h3>Project Management</h3><p>Dedicated project oversight to keep every engagement organized, on schedule, and aligned to your goals.</p></div>
+      <div class="svc-card sr d11"><div class="svc-n">12</div><div class="svc-ico">&#128222;</div><h3>Patient Calling</h3><p>Friendly, professional patient outreach for appointment reminders, follow-ups, and billing queries.</p></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- PROCESS -->
+<section class="section process-bg" id="process">
+  <div class="inner">
+    <div class="sr" style="text-align:center">
+      <div class="eyebrow" style="justify-content:center">How It Works</div>
+      <h2 class="h2" style="text-align:center">Smart Revenue Cycle<br><em>Management For Healthcare</em></h2>
+      <p class="lead" style="text-align:center;margin:0 auto">End-to-end revenue cycle management focused on accuracy, compliance, and financial performance — a proven five-step process.</p>
+    </div>
+    <div class="process-steps">
+      <div class="pstep sr d1"><div class="pstep-circle">&#128193;</div><h4>Patient Registration</h4><p>Accurate demographic and insurance data capture from the very first touchpoint</p></div>
+      <div class="pstep sr d2"><div class="pstep-circle">&#128269;</div><h4>Eligibility &amp; Auth</h4><p>Real-time benefit verification and prior authorization before services are delivered</p></div>
+      <div class="pstep sr d3"><div class="pstep-circle">&#127991;&#65039;</div><h4>Medical Coding</h4><p>Certified coders assign precise ICD-10, CPT codes for maximum reimbursement</p></div>
+      <div class="pstep sr d4"><div class="pstep-circle">&#128228;</div><h4>Claims Submission</h4><p>Clean claim submission with real-time tracking and error scrubbing</p></div>
+      <div class="pstep sr d5"><div class="pstep-circle">&#128181;</div><h4>Payment &amp; AR</h4><p>Rapid payment posting, denial appeals, and relentless AR follow-up</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="section" id="why">
+  <div class="inner">
+    <div class="why-grid">
+      <div class="sl">
+        <div class="eyebrow">Why Choose Us</div>
+        <h2 class="h2">Where Revenue Intelligence<br><em>Meets Precision Care</em></h2>
+        <p class="lead">We tailor our RCM workflows to match your specialty, payer mix, and operational structure — ensuring faster reimbursements, fewer rejections, and full transparency at every stage.</p>
+        <div class="val-cards">
+          <div class="val-card"><span class="ico">&#127919;</span><h4>Precision Coding</h4><p>Certified coders with specialty expertise minimize errors and rejections.</p></div>
+          <div class="val-card"><span class="ico">&#128274;</span><h4>Full Compliance</h4><p>HIPAA-compliant processes protecting patient data at every step.</p></div>
+          <div class="val-card"><span class="ico">&#128200;</span><h4>Proven Growth</h4><p>Average 40% revenue increase within the first 90 days of partnership.</p></div>
+          <div class="val-card"><span class="ico">&#129309;</span><h4>Dedicated Team</h4><p>A dedicated account manager who knows your practice inside and out.</p></div>
+        </div>
+        <div class="vpills">
+          <span class="vpill">Compassion</span><span class="vpill">Transparency</span>
+          <span class="vpill">Excellence</span><span class="vpill">Collaboration</span><span class="vpill">Innovation</span>
+        </div>
+      </div>
+      <div class="sr2">
+        <div class="metrics-block">
+          <img src="images/Hero section H3.jpg" alt="Healthcare team collaboration" loading="lazy" referrerpolicy="no-referrer" style="background:#e8eef2">
+          <div class="mets-grid">
+            <div class="met-box"><span class="mn">99<span>%</span></span><span class="ml">Client Retention</span></div>
+            <div class="met-box"><span class="mn">72<span>h</span></span><span class="ml">Claims Turnaround</span></div>
+            <div class="met-box"><span class="mn">$2.4<span>M+</span></span><span class="ml">Revenue Recovered</span></div>
+            <div class="met-box"><span class="mn">40<span>%</span></span><span class="ml">Avg Revenue Lift</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISION MISSION -->
+<section class="section vm-bg">
+  <div class="inner">
+    <div class="sr" style="text-align:center;margin-bottom:44px">
+      <div class="eyebrow" style="justify-content:center">Inside J RCM Services</div>
+      <h2 class="h2" style="text-align:center;color:#fff">Discover A Smarter Way To<br><em>Manage Healthcare Revenue</em></h2>
+      <p class="lead" style="text-align:center;margin:0 auto;color:rgba(255,255,255,.52)">Rooted in accuracy and compliance, we combine healthcare expertise, modern technology, and ethical practices to build revenue systems for long-term sustainability.</p>
+    </div>
+    <div class="vm-grid">
+      <div class="vm-card sl"><h3>Our Vision</h3><p>We see healthcare revenue management as more than billing. It is about creating financial clarity, operational confidence, and stability for healthcare providers. J RCM Services exists to support medical practices with systems that are precise, compliant, and designed to strengthen care delivery through financial efficiency.</p></div>
+      <div class="vm-card sr2"><h3>Our Mission</h3><p>Our mission is to deliver reliable, customized revenue cycle management solutions that reduce administrative burden and improve cash flow. Through expert medical coding, accurate billing, and proactive denial management, we help healthcare providers focus on what matters most — patient care.</p></div>
+    </div>
+    <div class="vm-img sr">
+      <img src="images/Hero section H4.jpg" alt="Healthcare professionals" loading="lazy" referrerpolicy="no-referrer" style="background:#e8eef2">
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="cta-band">
+  <div class="cta-inner sr">
+    <h2>Let&#39;s Strengthen Your Revenue Cycle</h2>
+    <p>Have questions about our services or need support with your revenue cycle? Our team is ready to help you improve accuracy, compliance, and financial performance. Get in touch to start a conversation tailored to your practice.</p>
+    <div class="cta-btns">
+      <button class="btn btn-navy" id="ctaApptBtn">Schedule Free Consultation &nbsp;&#8594;</button>
+      <a href="tel:+918408040257" class="btn btn-ghost">&#128222; &nbsp;+91 84080 40257 / +91 73787 24884</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="fb-icon"><img src="images/logo.WEBP" alt="J RCM Services logo" style="width:90%;height:90%;object-fit:contain"></div>
+        <div class="fb-name">J RCM Services</div>
+        <span class="fb-tag">Empowering Healthcare. Optimizing Revenue.</span>
+        <p class="fb-desc">We take care of your revenue cycle with accuracy and clarity so you can focus on scaling care, confidence, and impact.</p>
+        <div class="socials">
+          <a href="https://www.linkedin.com/company/prism-rcm-llc/" target="_blank" rel="noopener" class="soc">in</a>
+          <a href="#" class="soc">X</a><a href="#" class="soc">f</a>
+          <a href="mailto:jrcmservices1@gmail.com" class="soc">@</a>
+        </div>
+      </div>
+      <div class="fcol"><h4>Services</h4><ul class="flinks"><li><a>Medical Coding</a></li><li><a>Charge Entry</a></li><li><a>Payment Posting</a></li><li><a>AR Follow-up</a></li><li><a>Denial Management</a></li><li><a>Eligibility Verification</a></li><li><a>Outsourcing</a></li><li><a>Patient Calling</a></li></ul></div>
+      <div class="fcol"><h4>Company</h4><ul class="flinks"><li><a id="fAbout">About Us</a></li><li><a id="fWhy">Why Choose Us</a></li><li><a id="fProcess">Our Process</a></li><li><a id="fContact">Contact Us</a></li></ul></div>
+      <div class="fcol"><h4>Contact</h4><ul class="flinks"><li><a href="mailto:jrcmservices1@gmail.com">jrcmservices1@gmail.com</a></li><li><a href="tel:+918408040257">+91 84080 40257 / +91 73787 24884</a></li><li><a>Pune, India</a></li><li><a>HIPAA Compliance</a></li><li><a>Privacy Policy</a></li></ul></div>
+    </div>
+    <div class="fbot">
+      <p>&#169; 2026 <span>J RCM Services</span>. All rights reserved.</p>
+      <p>Designed with precision for healthcare excellence</p>
+    </div>
+  </div>
+</footer>
+</div><!-- /page-home -->
+
+<!-- ════════ PAGE: APPOINTMENT ════════ -->
+<div id="page-appointment" class="page">
+<section class="appt-hero">
+  <div class="appt-hero-inner">
+    <div class="badge" style="margin-bottom:20px"><span class="badge-dot"></span><span>Schedule Your Free Consultation</span></div>
+    <h1>Book An Appointment<br><em>With Our RCM Experts</em></h1>
+    <p>With a team of skillful professionals, we offer you the best business and financial solutions and the latest technology to make your process easy and up to date.</p>
+  </div>
+</section>
+<section class="appt-section">
+  <div class="appt-grid">
+    <div class="appt-info">
+      <div class="info-card sl d1"><div class="info-card-top"><div class="info-icon">&#9993;&#65039;</div><h4>Email Address</h4></div><a href="mailto:jrcmservices1@gmail.com">jrcmservices1@gmail.com</a></div>
+      <div class="info-card sl d2"><div class="info-card-top"><div class="info-icon">&#128222;</div><h4>Contact Info</h4></div><a href="tel:+918408040257">Hotline: +91 84080 40257 / +91 73787 24884</a></div>
+      <div class="info-card sl d3"><div class="info-card-top"><div class="info-icon">&#128205;</div><h4>Our Address</h4></div><p>Pune, Maharashtra, India</p></div>
+      <div class="info-card sl d4"><div class="info-card-top"><div class="info-icon">&#128336;</div><h4>Business Hours</h4></div><p>Mon&#8211;Fri: 8:00 AM &#8211; 6:00 PM CST&nbsp;&nbsp;|&nbsp;&nbsp;Sat: By Appointment</p></div>
+      <div class="info-promo sl d5">
+        <h4>&#127873; Free Revenue Cycle Audit</h4>
+        <p>Get a complimentary revenue cycle analysis worth $500. Identify revenue leakage and opportunities &#8212; no obligation, completely free.</p>
+      </div>
+      <div class="map-wrap sl d6">
+        <iframe src="https://www.google.com/maps?q=Pune,+Maharashtra,+India&output=embed" width="100%" height="190" style="border:0;display:block" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+    <div class="form-wrap sr2">
+      <h3>Schedule An Appointment With Us!</h3>
+      <p class="sub">Fill in your details and our team will get back to you within 24 hours to confirm your appointment.</p>
+      <form id="apptForm">
+      <div class="frow">
+        <div class="fg"><label>First Name *</label><input type="text" name="First Name" placeholder="John" required></div>
+        <div class="fg"><label>Last Name *</label><input type="text" name="Last Name" placeholder="Smith" required></div>
+      </div>
+      <div class="fg"><label>Email Address *</label><input type="email" name="Email" placeholder="john@yourpractice.com" required></div>
+      <div class="fg"><label>Phone Number *</label><input type="tel" name="Phone" placeholder="(555) 000-0000" required></div>
+      <div class="fg"><label>Practice / Organization *</label><input type="text" name="Practice / Organization" placeholder="Your Practice or Hospital Name" required></div>
+      <div class="frow">
+        <div class="fg"><label>Specialty</label><select name="Specialty"><option value="">Select Specialty</option><option>Cardiology</option><option>Orthopedics</option><option>Behavioral Health</option><option>Primary Care</option><option>Oncology</option><option>Neurology</option><option>Pediatrics</option><option>Other</option></select></div>
+        <div class="fg"><label>Practice Size</label><select name="Practice Size"><option value="">No. of Providers</option><option>1&#8211;5 Providers</option><option>6&#8211;15 Providers</option><option>16&#8211;50 Providers</option><option>50+ Providers</option></select></div>
+      </div>
+      <div class="fg"><label>Service Interested In</label><select name="Service Interested In"><option value="">Select a Service</option><option>Medical Coding (CPT, ICD-10-CM, HCPCS)</option><option>Charge Entry</option><option>Payment Posting</option><option>Account Receivable (AR) Follow-up</option><option>Denial Management</option><option>Eligibility Verification</option><option>Data Entry</option><option>Typing</option><option>Customer Service</option><option>Outsourcing</option><option>Project Management</option><option>Free Revenue Cycle Audit</option></select></div>
+      <div class="fg"><label>Preferred Appointment Date</label><input type="date" name="Preferred Date"></div>
+      <div class="fg"><label>Message / Additional Notes</label><textarea name="Message" placeholder="Tell us about your current revenue cycle challenges and what you would like to achieve with our partnership..."></textarea></div>
+      <button type="submit" class="fsubmit" id="apptBtn">Submit Now &nbsp;&#8594;</button>
+      <button type="button" class="fsubmit" id="apptWhatsappBtn" style="margin-top:10px;background:#25D366">Send via WhatsApp &nbsp;&#128241;</button>
+      <p id="apptFormMsg" style="margin-top:10px;font-size:.82rem"></p>
+      </form>
+    </div>
+  </div>
+</section>
+<footer><div class="footer-inner"><div class="footer-grid"><div><div class="fb-icon"><img src="images/logo.WEBP" alt="J RCM Services logo" style="width:90%;height:90%;object-fit:contain"></div><div class="fb-name">J RCM Services</div><span class="fb-tag">Empowering Healthcare. Optimizing Revenue.</span><p class="fb-desc">We take care of your revenue cycle with accuracy and clarity.</p><div class="socials"><a href="#" class="soc">in</a><a href="#" class="soc">X</a><a href="#" class="soc">f</a><a href="mailto:jrcmservices1@gmail.com" class="soc">@</a></div></div><div class="fcol"><h4>Services</h4><ul class="flinks"><li><a>Medical Coding</a></li><li><a>Charge Entry</a></li><li><a>Payment Posting</a></li><li><a>AR Follow-up</a></li><li><a>Denial Management</a></li><li><a>Eligibility Verification</a></li><li><a>Outsourcing</a></li><li><a>Patient Calling</a></li></ul></div><div class="fcol"><h4>Company</h4><ul class="flinks"><li><a id="fHome2">Home</a></li><li><a>About Us</a></li><li><a id="fContact2">Contact Us</a></li></ul></div><div class="fcol"><h4>Contact</h4><ul class="flinks"><li><a href="mailto:jrcmservices1@gmail.com">jrcmservices1@gmail.com</a></li><li><a href="tel:+918408040257">+91 84080 40257 / +91 73787 24884</a></li><li><a>India</a></li></ul></div></div><div class="fbot"><p>&#169; 2026 <span>J RCM Services</span>. All rights reserved.</p><p>Designed with precision for healthcare excellence</p></div></div></footer>
+</div><!-- /page-appointment -->
+
+<!-- ════════ PAGE: CONTACT ════════ -->
+<div id="page-contact" class="page">
+<section class="contact-hero">
+  <div class="contact-hero-inner">
+    <div class="badge" style="margin-bottom:20px"><span class="badge-dot"></span><span>We Are Ready To Help</span></div>
+    <h1>Let&#39;s Strengthen Your<br><em>Revenue Cycle</em></h1>
+    <p>Have questions about our services or need support with your revenue cycle? Our team is ready to help you improve accuracy, compliance, and financial performance.</p>
+  </div>
+</section>
+<section class="contact-section">
+  <div class="contact-cards">
+    <div class="c-card sr d1"><div class="c-card-ico">&#9993;&#65039;</div><h4>Email Address</h4><a href="mailto:jrcmservices1@gmail.com">jrcmservices1@gmail.com</a><p style="margin-top:7px;font-size:.76rem">We respond within 24 hours on business days</p></div>
+    <div class="c-card sr d2"><div class="c-card-ico">&#128222;</div><h4>Contact Info</h4><a href="tel:+918408040257">Hotline: +91 84080 40257 / +91 73787 24884</a><p style="margin-top:7px;font-size:.76rem">Mon&#8211;Fri 8:00 AM &#8211; 6:00 PM CST</p></div>
+    <div class="c-card sr d3"><div class="c-card-ico">&#128205;</div><h4>Our Address</h4><p>Pune, Maharashtra</p><p>India</p></div>
+  </div>
+  <div class="contact-bottom">
+    <div class="contact-form-box sl">
+      <h3>Send Us A Message</h3>
+      <p class="sub">Have a question or need more information? Fill out the form and our team will reach out promptly.</p>
+      <form id="contactForm">
+      <div class="frow">
+        <div class="fg"><label>First Name *</label><input type="text" name="First Name" placeholder="John" required></div>
+        <div class="fg"><label>Last Name *</label><input type="text" name="Last Name" placeholder="Smith" required></div>
+      </div>
+      <div class="fg"><label>Email Address *</label><input type="email" name="Email" placeholder="john@yourpractice.com" required></div>
+      <div class="fg"><label>Phone Number</label><input type="tel" name="Phone" placeholder="(555) 000-0000"></div>
+      <div class="fg"><label>Subject</label><select name="Subject"><option value="">Select Subject</option><option>General Inquiry</option><option>Service Information</option><option>Pricing &amp; Packages</option><option>Technical Support</option><option>Partnership Opportunity</option><option>Billing Question</option><option>Other</option></select></div>
+      <div class="fg"><label>Your Message *</label><textarea name="Message" placeholder="How can we help you? Tell us about your practice and revenue cycle challenges..." required></textarea></div>
+      <button type="submit" class="fsubmit" id="contactBtn">Send Message &nbsp;&#8594;</button>
+      <button type="button" class="fsubmit" id="contactWhatsappBtn" style="margin-top:10px;background:#25D366">Send via WhatsApp &nbsp;&#128241;</button>
+      <p id="contactFormMsg" style="margin-top:10px;font-size:.82rem"></p>
+      </form>
+    </div>
+    <div class="map-side sr2">
+      <div>
+        <h3 style="font-size:1rem;font-weight:700;color:var(--navy);padding:18px 20px 14px;background:#fff;border-radius:14px 14px 0 0;border:1px solid var(--border);border-bottom:none">&#128205; Our Office Location</h3>
+        <div style="border-radius:0 0 14px 14px;overflow:hidden;border:1px solid var(--border);border-top:none">
+          <iframe src="https://www.google.com/maps?q=Pune,+Maharashtra,+India&output=embed" width="100%" height="280" style="border:0;display:block" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+      <div class="why-contact">
+        <h4>Why Contact Us?</h4>
+        <ul class="checklist">
+          <li>Get a free revenue cycle assessment</li>
+          <li>Learn about custom RCM solutions for your specialty</li>
+          <li>Speak with a certified billing expert directly</li>
+          <li>No commitment &#8212; just answers to your questions</li>
+        </ul>
+        <div style="margin-top:20px"><button class="btn btn-teal" style="width:100%;justify-content:center" id="contactApptBtn">Book Appointment Instead &nbsp;&#8594;</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer><div class="footer-inner"><div class="footer-grid"><div><div class="fb-icon"><img src="images/logo.WEBP" alt="J RCM Services logo" style="width:90%;height:90%;object-fit:contain"></div><div class="fb-name">J RCM Services</div><span class="fb-tag">Empowering Healthcare. Optimizing Revenue.</span><p class="fb-desc">We take care of your revenue cycle with accuracy and clarity.</p><div class="socials"><a href="#" class="soc">in</a><a href="#" class="soc">X</a><a href="#" class="soc">f</a><a href="mailto:jrcmservices1@gmail.com" class="soc">@</a></div></div><div class="fcol"><h4>Services</h4><ul class="flinks"><li><a>Medical Coding</a></li><li><a>Charge Entry</a></li><li><a>Payment Posting</a></li><li><a>AR Follow-up</a></li><li><a>Denial Management</a></li><li><a>Eligibility Verification</a></li><li><a>Outsourcing</a></li><li><a>Patient Calling</a></li></ul></div><div class="fcol"><h4>Company</h4><ul class="flinks"><li><a id="fHome3">Home</a></li><li><a>About Us</a></li><li><a id="fAppt3">Book Appointment</a></li></ul></div><div class="fcol"><h4>Contact</h4><ul class="flinks"><li><a href="mailto:jrcmservices1@gmail.com">jrcmservices1@gmail.com</a></li><li><a href="tel:+918408040257">+91 84080 40257 / +91 73787 24884</a></li><li><a>India</a></li></ul></div></div><div class="fbot"><p>&#169; 2026 <span>J RCM Services</span>. All rights reserved.</p><p>Designed with precision for healthcare excellence</p></div></div></footer>
+</div><!-- /page-contact -->
+
+<script src="script.js"></script>
+</body>
+</html>
